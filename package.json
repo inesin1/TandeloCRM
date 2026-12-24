@@ -33,7 +33,7 @@
     "@primeicons/angular": "^8.0.0",
     "@primeuix/themes": "^3.0.0",
     "argon2": "^0.45.1",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.15.1",
     "drizzle-orm": "^0.45.2",
